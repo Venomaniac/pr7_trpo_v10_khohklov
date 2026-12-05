@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\pr7_trpo_v10_khokhlov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|c:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|solutionrelative:pr7_trpo_v10_khokhlov\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\converter\\servboldconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|solutionrelative:pr7_trpo_v10_khokhlov\\converter\\servboldconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\converter\\servpercentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|solutionrelative:pr7_trpo_v10_khokhlov\\converter\\servpercentconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\models\\cafeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|solutionrelative:pr7_trpo_v10_khokhlov\\models\\cafeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{983478AC-4305-4771-832F-18683DA6C046}|pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov.csproj|solutionrelative:pr7_trpo_v10_khokhlov\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServBoldConverter.cs",
+              "DocumentMoniker": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\Converter\\ServBoldConverter.cs",
+              "RelativeDocumentMoniker": "pr7_trpo_v10_khokhlov\\Converter\\ServBoldConverter.cs",
+              "ToolTip": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\Converter\\ServBoldConverter.cs",
+              "RelativeToolTip": "pr7_trpo_v10_khokhlov\\Converter\\ServBoldConverter.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:40:01.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServPercentConverter.cs",
+              "DocumentMoniker": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\Converter\\ServPercentConverter.cs",
+              "RelativeDocumentMoniker": "pr7_trpo_v10_khokhlov\\Converter\\ServPercentConverter.cs",
+              "ToolTip": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\Converter\\ServPercentConverter.cs",
+              "RelativeToolTip": "pr7_trpo_v10_khokhlov\\Converter\\ServPercentConverter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:23:23.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CafeOrder.cs",
+              "DocumentMoniker": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\Models\\CafeOrder.cs",
+              "RelativeDocumentMoniker": "pr7_trpo_v10_khokhlov\\Models\\CafeOrder.cs",
+              "ToolTip": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\Models\\CafeOrder.cs",
+              "RelativeToolTip": "pr7_trpo_v10_khokhlov\\Models\\CafeOrder.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:54:27.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "pr7_trpo_v10_khokhlov\\MainWindow.xaml",
+              "ToolTip": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\MainWindow.xaml",
+              "RelativeToolTip": "pr7_trpo_v10_khokhlov\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T09:25:06.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "pr7_trpo_v10_khokhlov\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\pr7_trpo_v10_khokhlov\\pr7_trpo_v10_khokhlov\\MainWindow.xaml.cs",
+              "RelativeToolTip": "pr7_trpo_v10_khokhlov\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T09:25:02.45Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

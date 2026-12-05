@@ -1,0 +1,17 @@
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\bin\Debug\pr7_trpo_v10_khokhlov.exe.config
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\bin\Debug\pr7_trpo_v10_khokhlov.exe
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\bin\Debug\pr7_trpo_v10_khokhlov.pdb
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.csproj.AssemblyReference.cache
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\MainWindow.g.cs
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\App.g.cs
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov_MarkupCompile.cache
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov_MarkupCompile.lref
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\MainWindow.baml
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.g.resources
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.Properties.Resources.resources
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.csproj.GenerateResource.cache
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.csproj.CoreCompileInputs.cache
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.exe
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.pdb
+C:\pr7_trpo_v10_khokhlov\pr7_trpo_v10_khokhlov\obj\Debug\pr7_trpo_v10_khokhlov.exe.config
